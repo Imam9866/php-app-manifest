@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: dbcont
-          image: shaikmustafa/phpapp:dbimage
+          image: imam9866/phpapp:dbimage
 
           ports:
             - containerPort: 3306
