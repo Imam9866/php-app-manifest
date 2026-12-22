@@ -5,6 +5,8 @@ metadata:
 
 spec:
   ingressClassName: nginx
+  annotations:
+    nginx.ingress.kubernetes.io/rewrite-target: /
 
   rules:
     - http:
